@@ -14,7 +14,9 @@ CREATE TABLE IF NOT EXISTS creators (
   name TEXT NOT NULL,
   password_hash TEXT NOT NULL,
   password_salt TEXT NOT NULL,
-  created_at TEXT NOT NULL
+  created_at TEXT NOT NULL,
+  reset_token TEXT,
+  reset_expires TEXT
 );
 
 CREATE TABLE IF NOT EXISTS campaigns (

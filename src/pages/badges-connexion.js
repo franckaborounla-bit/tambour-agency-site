@@ -11,7 +11,8 @@ module.exports = function () {
         <div id="loginError" style="display:none; color:#E45327; margin-bottom:16px; font-size:.9rem"></div>
         <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
       </form>
-      <p class="form-note" style="margin-top:20px">Pas encore de compte ? <a href="/badges-inscription.html" style="color:var(--orange)">Créez-en un</a></p>
+      <p class="form-note" style="margin-top:14px"><a href="/badges-mot-de-passe-oublie.html" style="color:var(--orange)">Mot de passe oublié ?</a></p>
+      <p class="form-note" style="margin-top:6px">Pas encore de compte ? <a href="/badges-inscription.html" style="color:var(--orange)">Créez-en un</a></p>
     </div>
   </section>
   <script>

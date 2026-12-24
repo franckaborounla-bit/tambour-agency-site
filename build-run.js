@@ -110,6 +110,18 @@ const PAGES = [
     content: require("./src/pages/badges-connexion.js"),
   },
   {
+    file: "badges-mot-de-passe-oublie.html",
+    title: "Mot de passe oublié | Badges Tambour Agency",
+    description: "Réinitialisez le mot de passe de votre compte créateur de badges Tambour Agency.",
+    content: require("./src/pages/badges-mot-de-passe-oublie.js"),
+  },
+  {
+    file: "badges-reinitialiser.html",
+    title: "Réinitialiser le mot de passe | Badges Tambour Agency",
+    description: "Choisissez un nouveau mot de passe pour votre compte créateur de badges Tambour Agency.",
+    content: require("./src/pages/badges-reinitialiser.js"),
+  },
+  {
     file: "badges-tableau-de-bord.html",
     title: "Tableau de bord | Badges Tambour Agency",
     description: "Gérez vos campagnes de badges et suivez le nombre de badges générés.",
